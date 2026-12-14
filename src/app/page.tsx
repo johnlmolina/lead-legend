@@ -230,6 +230,9 @@ export default function Home() {
       <footer className="border-t border-zinc-900/5 py-10">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 text-sm text-zinc-500 sm:flex-row">
           <Logo wordmarkClassName="text-zinc-500" />
+          <Link href="/privacy" className="hover:text-zinc-900">
+            Privacy Policy
+          </Link>
           <p>&copy; {new Date().getFullYear()} Lead Legend. All rights reserved.</p>
         </div>
       </footer>
